@@ -1,0 +1,12 @@
+# Ignore the local python virtual environment
+rag-env/
+__pycache__/
+*.pyc
+
+# Ignore the local vector database storage directory
+local_chroma_db/
+
+# Ignore all private documents and payslips
+*.pdf
+*.xlsx
+*.csv
